@@ -1,0 +1,7 @@
+{
+    "python.createEnvironment.trigger": "off",
+    "python.defaultInterpreterPath": "c:\\Users\\ravi\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "[pip-requirements]": {
+        
+    }
+}
